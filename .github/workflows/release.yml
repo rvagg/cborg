@@ -34,7 +34,7 @@ jobs:
           git merge-base --is-ancestor "$GITHUB_SHA" origin/master
           node --input-type=module -e 'import fs from "node:fs"; const tag = process.argv[1]; const pkg = JSON.parse(fs.readFileSync("package.json")); const manifest = JSON.parse(fs.readFileSync(".github/release-please-manifest.json")); if (pkg.name !== "cborg" || pkg.version !== tag.slice(1) || manifest["."] !== tag.slice(1)) process.exit(1)' "$tag"
       - name: Set up Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: lts/*
       - name: Install dependencies
