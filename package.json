@@ -4,6 +4,7 @@
   "description": "Fast CBOR with a focus on strictness",
   "main": "cborg.js",
   "type": "module",
+  "sideEffects": false,
   "bin": {
     "cborg": "lib/bin.js"
   },
