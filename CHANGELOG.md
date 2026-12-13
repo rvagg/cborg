@@ -4,6 +4,14 @@
 
 * add agent context docs ([#205](https://github.com/rvagg/cborg/issues/205)) ([02bf530](https://github.com/rvagg/cborg/commit/02bf5305271420fa2324a66fd79b5a4e28242f29))
 
+## [7.0.1](https://github.com/rvagg/cborg/compare/v7.0.0...v7.0.1) (2026-12-11)
+
+
+### Trivial Changes
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#247](https://github.com/rvagg/cborg/issues/247)) ([762625d](https://github.com/rvagg/cborg/commit/762625dced598e5837f5c1634a2def55090c8ee2))
+* mark package as side effect free ([#249](https://github.com/rvagg/cborg/issues/249)) ([72ac8bb](https://github.com/rvagg/cborg/commit/72ac8bbe4b38fb52da32bb403cb9cd57cf8825c6))
+
 ## [7.0.0](https://github.com/rvagg/cborg/compare/v6.2.1...v7.0.0) (2026-11-13)
 
 
