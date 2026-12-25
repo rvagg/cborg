@@ -4,6 +4,13 @@
 
 * add agent context docs ([#205](https://github.com/rvagg/cborg/issues/205)) ([02bf530](https://github.com/rvagg/cborg/commit/02bf5305271420fa2324a66fd79b5a4e28242f29))
 
+## [7.0.2](https://github.com/rvagg/cborg/compare/v7.0.1...v7.0.2) (2026-12-25)
+
+
+### Trivial Changes
+
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.4 ([#253](https://github.com/rvagg/cborg/issues/253)) ([4fd378f](https://github.com/rvagg/cborg/commit/4fd378f8617575f3abdbfa641e4609d88c985560))
+
 ## [7.0.1](https://github.com/rvagg/cborg/compare/v7.0.0...v7.0.1) (2026-12-11)
 
 
